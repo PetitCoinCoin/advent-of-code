@@ -9,3 +9,7 @@ Day 2 introduced me to OpenStruct and scan.
 Day 3 introduced me to clone, binary and a lot of cast. I don't know if this is the Ruby way though :woman_shrugging:.
 
 Day 4 introduced me to any? and a little bit of Class. I have to take a look at global variables though.
+
+Day 5 introduced me to step and zip. I also took a look at global variables! I feel like the syntax shouldn't be so verbose though (it would definitely take me fewer lines in Python).
+
+Day 6 is the (in)famous lanternfish! Not so complicated once you know the trick. Anyway, I really love the `until` keyword, and the ternary operator.

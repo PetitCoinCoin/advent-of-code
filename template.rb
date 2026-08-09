@@ -15,12 +15,12 @@ end
 if __FILE__ == $0
     args = parse_args
     t = Time.now
-    data = nil
+    $data = nil
     File.open("#{File.dirname($0)}/inputs/#{File.basename($0, ".*")}.txt", "r") do |f|
-      data = f.read.split("\n")
+      $data = f.read.split("\n")
     end
     if args.part == "1"
-      puts data
+      puts $data
     else
         raise "Solve part 1 first ;)"
     end
