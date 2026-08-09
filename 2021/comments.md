@@ -13,3 +13,5 @@ Day 4 introduced me to any? and a little bit of Class. I have to take a look at 
 Day 5 introduced me to step and zip. I also took a look at global variables! I feel like the syntax shouldn't be so verbose though (it would definitely take me fewer lines in Python).
 
 Day 6 is the (in)famous lanternfish! Not so complicated once you know the trick. Anyway, I really love the `until` keyword, and the ternary operator.
+
+For day 7, interesting how using a lambda or a function to pass to the `sum` significantly increases the runtime. So I'll stick to the redundant syntax between parts.
