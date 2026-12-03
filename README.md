@@ -7,16 +7,19 @@ I participated to my first Advent of code in 2023. I loved it so much I decided 
 
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  Advent of Code - 444/554 ⭐
+  Advent of Code - 446/556 ⭐
 </h1>
 <h1 align="center">
-  2026 - 4 ⭐ - Python
+  2026 - 6 ⭐ - Python
 </h1>
 <a href="2026/day_01.py">
   <img src=".aoc_tiles/tiles/2026/01.png" width="161px">
 </a>
 <a href="2026/day_02.py">
   <img src=".aoc_tiles/tiles/2026/02.png" width="161px">
+</a>
+<a href="2026/day_03.py">
+  <img src=".aoc_tiles/tiles/2026/03.png" width="161px">
 </a>
 <h1 align="center">
   2025 - 24 ⭐ - Python
