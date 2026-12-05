@@ -51,7 +51,7 @@ if __name__ == "__main__":
             diff = numbers - old_numbers
             old_numbers = deepcopy(numbers)
             for start in diff:
-                for p in product(data, repeat=3):
-                    numbers.add(get_number(str(start), p))
+                for instr in data:
+                    numbers.add(get_number(str(start), [instr]))
         print(sum(numbers))
     print(time() - t)
