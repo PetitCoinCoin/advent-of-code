@@ -9,3 +9,5 @@ Haha first trouble on day 4! It took me too long, but at least I avoided brutefo
 As I was going to plug my laptop and letting the bruteforce P2 run, I figured I misinterpreted the "any number of buttons" instruction. So I had to think a bit more, and surprinsingly, I found a way. Not fast, but reasonable (~18sec with python, almost 3sec with pypy). Edit: down to 1.5sec with python! Edit 2: finally under the second!
 
 I liked day 6 because it's one of those puzzles where you don't really need to code to get the solution (for P2). Still, I tried to find a way to do it programmatically afterwards.
+
+I knew day 8 P2 would involve a (way too) big number, but ran into naive implementation for part 1 anyway. Solved part 2 with recursion. I really like this kind of puzzle (even more when I get the trick :laughing:)
