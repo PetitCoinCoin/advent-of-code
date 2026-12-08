@@ -11,3 +11,5 @@ As I was going to plug my laptop and letting the bruteforce P2 run, I figured I 
 I liked day 6 because it's one of those puzzles where you don't really need to code to get the solution (for P2). Still, I tried to find a way to do it programmatically afterwards.
 
 I knew day 8 P2 would involve a (way too) big number, but ran into naive implementation for part 1 anyway. Solved part 2 with recursion. I really like this kind of puzzle (even more when I get the trick :laughing:)
+
+I finally finished day 7 P2. As I added a solver last year, I wanted to use it here. But it doesn't work here, so I had to use sympy. Too bad I couldn't solve this only with standard libraries.

@@ -3,8 +3,8 @@ from time import time
 
 class Solver:
     """
-    self.Aim to solve self.AX = B.
-    - self.A is an m * n matrix
+    Aim to solve AX = B.
+    - A is an m * n matrix
     - X is a n * 1 matrix representing the unknowns
     - B is an m * 1 matrix representing the right parts of the m equations
     """
