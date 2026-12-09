@@ -13,3 +13,5 @@ I liked day 6 because it's one of those puzzles where you don't really need to c
 I knew day 8 P2 would involve a (way too) big number, but ran into naive implementation for part 1 anyway. Solved part 2 with recursion. I really like this kind of puzzle (even more when I get the trick :laughing:)
 
 I finally finished day 7 P2. As I added a solver last year, I wanted to use it here. But it doesn't work here, so I had to use sympy. Too bad I couldn't solve this only with standard libraries.
+
+Day 9 P2 is highly unefficient, with a lot of things hard coded, but it got me to the result. I first went for an approach with a heap, which was correct but ran forever on the real input. A more naive approach was better.P2 runs in ~20sec with pypy, and almost 2minutes with python. Funny to see that pypy and python do not take the same path (some `print` in the loops give different results in both cases).
