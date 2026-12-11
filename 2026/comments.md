@@ -17,3 +17,5 @@ I finally finished day 7 P2. As I added a solver last year, I wanted to use it h
 Day 9 P2 is highly unefficient, with a lot of things hard coded, but it got me to the result. I first went for an approach with a heap, which was correct but ran forever on the real input. A more naive approach was better.P2 runs in ~20sec with pypy, and almost 2minutes with python. Funny to see that pypy and python do not take the same path (some `print` in the loops give different results in both cases).
 
 I loved day 10 because I finally understood a new algorithm! I've seen A* mentionned in the past, but now I get why we use it, and how we build it.
+
+Day 10 P2 may not be the most beautiful code, but at least I'm happy I found how to handle this.
